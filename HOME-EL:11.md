@@ -5,31 +5,24 @@
 
 Welcome to the UNIT3 project documentation.
 
-This project demonstrates GitHub, Git version control, and Markdown formatting.
+This Wiki explains GitHub, Git commands, repository management, and Markdown.
 
-## Project Features
+## Documentation Pages
 
-- Repository management
+Explore the following pages:
+
+1. [Installation Guide](Installation-Guide)
+2. [Git Commands](Git-Commands)
+
+## Features
+
+- Git version control
+- GitHub repository management
 - Markdown documentation
-- Git commands
-- Version control
-
-## Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/purahangowdaks/UNIT3.git
-```
-
-Navigate to the folder:
-
-```bash
-cd UNIT3
-```
+- Project collaboration
 
 ## Author
 
 Purahan Gowda KS
 
-[Visit GitHub](https://github.com/purahangowdaks)
+[GitHub Profile](https://github.com/purahangowdaks)
