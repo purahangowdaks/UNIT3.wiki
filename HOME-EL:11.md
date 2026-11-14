@@ -11,8 +11,8 @@ This Wiki explains GitHub, Git commands, repository management, and Markdown.
 
 Explore the following pages:
 
-1. [Installation Guide](Installation-Guide)
-2. [Git Commands](Git-Commands)
+1. Installation Guide:EL11(Installation-Guide)
+2. GIT-COMMANDS:EL11(Git-Commands)
 
 ## Features
 
