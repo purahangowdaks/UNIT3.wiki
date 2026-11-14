@@ -1,28 +1,31 @@
 
-# Welcome to UNIT3 Wiki
+# Welcome to UNIT3
 
-## Introduction
+## Project Documentation
 
-Welcome to the UNIT3 project documentation.
+Welcome to the UNIT3 GitHub project Wiki.
 
-This Wiki explains GitHub, Git commands, repository management, and Markdown.
+This Wiki contains information about Git, GitHub, repository management, and project setup.
 
-## Documentation Pages
+## Index
 
-Explore the following pages:
+Explore the following documentation pages:
 
-1. [Installation Guide](Installation-Guide)
+1. [Setup Guide](Setup-Guide)
 2. [Git Commands](Git-Commands)
 
-## Features
+## Project Features
 
 - Git version control
 - GitHub repository management
 - Markdown documentation
+- Wiki documentation
 - Project collaboration
+
+## Repository
+
+https://github.com/purahangowdaks/UNIT3
 
 ## Author
 
 Purahan Gowda KS
-
-[GitHub Profile](https://github.com/purahangowdaks)
